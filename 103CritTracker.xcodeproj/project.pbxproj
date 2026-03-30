@@ -3,33 +3,67 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		744B258E2F7A788500F2A8EB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25722F7A788500F2A8EB /* AppDelegate.swift */; };
+		744B258F2F7A788500F2A8EB /* BuildsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25742F7A788500F2A8EB /* BuildsView.swift */; };
+		744B25902F7A788500F2A8EB /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25752F7A788500F2A8EB /* CalculatorView.swift */; };
+		744B25912F7A788500F2A8EB /* CompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25762F7A788500F2A8EB /* CompareView.swift */; };
+		744B25922F7A788500F2A8EB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25772F7A788500F2A8EB /* ContentView.swift */; };
+		744B25932F7A788500F2A8EB /* CritColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25782F7A788500F2A8EB /* CritColors.swift */; };
+		744B25942F7A788500F2A8EB /* CritComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25792F7A788500F2A8EB /* CritComponents.swift */; };
+		744B25952F7A788500F2A8EB /* CritTrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B257A2F7A788500F2A8EB /* CritTrackerViewModel.swift */; };
+		744B25962F7A788500F2A8EB /* CritVisualStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B257B2F7A788500F2A8EB /* CritVisualStyle.swift */; };
+		744B25972F7A788500F2A8EB /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B257C2F7A788500F2A8EB /* HistoryView.swift */; };
+		744B25982F7A788500F2A8EB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B257D2F7A788500F2A8EB /* HomeView.swift */; };
+		744B25992F7A788500F2A8EB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25832F7A788500F2A8EB /* Models.swift */; };
+		744B259A2F7A788500F2A8EB /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25842F7A788500F2A8EB /* NotificationManager.swift */; };
+		744B259B2F7A788500F2A8EB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25852F7A788500F2A8EB /* OnboardingView.swift */; };
+		744B259C2F7A788500F2A8EB /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25862F7A788500F2A8EB /* RemindersView.swift */; };
+		744B259D2F7A788500F2A8EB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25872F7A788500F2A8EB /* RootView.swift */; };
+		744B259E2F7A788500F2A8EB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25882F7A788500F2A8EB /* SceneDelegate.swift */; };
+		744B259F2F7A788500F2A8EB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B25892F7A788500F2A8EB /* SettingsView.swift */; };
+		744B25A02F7A788500F2A8EB /* SimulationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B258A2F7A788500F2A8EB /* SimulationView.swift */; };
+		744B25A12F7A788500F2A8EB /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B258B2F7A788500F2A8EB /* StatsView.swift */; };
+		744B25A22F7A788500F2A8EB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744B258C2F7A788500F2A8EB /* ViewController.swift */; };
+		744B25A32F7A788500F2A8EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 744B25732F7A788500F2A8EB /* Assets.xcassets */; };
+		744B25A52F7A788500F2A8EB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 744B25802F7A788500F2A8EB /* LaunchScreen.storyboard */; };
+		744B25A62F7A788500F2A8EB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 744B25822F7A788500F2A8EB /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		281E45217712B12F1351F2EB /* Pods-103CritTracker.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-103CritTracker.debug.xcconfig"; path = "Target Support Files/Pods-103CritTracker/Pods-103CritTracker.debug.xcconfig"; sourceTree = "<group>"; };
+		744B25722F7A788500F2A8EB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		744B25732F7A788500F2A8EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		744B25742F7A788500F2A8EB /* BuildsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildsView.swift; sourceTree = "<group>"; };
+		744B25752F7A788500F2A8EB /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		744B25762F7A788500F2A8EB /* CompareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareView.swift; sourceTree = "<group>"; };
+		744B25772F7A788500F2A8EB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		744B25782F7A788500F2A8EB /* CritColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CritColors.swift; sourceTree = "<group>"; };
+		744B25792F7A788500F2A8EB /* CritComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CritComponents.swift; sourceTree = "<group>"; };
+		744B257A2F7A788500F2A8EB /* CritTrackerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CritTrackerViewModel.swift; sourceTree = "<group>"; };
+		744B257B2F7A788500F2A8EB /* CritVisualStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CritVisualStyle.swift; sourceTree = "<group>"; };
+		744B257C2F7A788500F2A8EB /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		744B257D2F7A788500F2A8EB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		744B257E2F7A788500F2A8EB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		744B257F2F7A788500F2A8EB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		744B25812F7A788500F2A8EB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		744B25832F7A788500F2A8EB /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		744B25842F7A788500F2A8EB /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		744B25852F7A788500F2A8EB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		744B25862F7A788500F2A8EB /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		744B25872F7A788500F2A8EB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		744B25882F7A788500F2A8EB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		744B25892F7A788500F2A8EB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		744B258A2F7A788500F2A8EB /* SimulationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulationView.swift; sourceTree = "<group>"; };
+		744B258B2F7A788500F2A8EB /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		744B258C2F7A788500F2A8EB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		746C187D2F7069C000F44B30 /* 103CritTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 103CritTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C0D883ACF0FDB4DA9870178 /* Pods_103CritTracker.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_103CritTracker.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CAB0C480310420B4E1F3822B /* Pods-103CritTracker.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-103CritTracker.release.xcconfig"; path = "Target Support Files/Pods-103CritTracker/Pods-103CritTracker.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		746C188F2F7069C200F44B30 /* Exceptions for "103CritTracker" folder in "103CritTracker" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 746C187C2F7069C000F44B30 /* 103CritTracker */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		746C187F2F7069C000F44B30 /* 103CritTracker */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				746C188F2F7069C200F44B30 /* Exceptions for "103CritTracker" folder in "103CritTracker" target */,
-			);
-			path = 103CritTracker;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		746C187A2F7069C000F44B30 /* Frameworks */ = {
@@ -42,11 +76,62 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		29F597AF5BF963DC44095F5E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C0D883ACF0FDB4DA9870178 /* Pods_103CritTracker.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		53A1301F547F5DB966B0448D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				281E45217712B12F1351F2EB /* Pods-103CritTracker.debug.xcconfig */,
+				CAB0C480310420B4E1F3822B /* Pods-103CritTracker.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		744B258D2F7A788500F2A8EB /* 103CritTracker */ = {
+			isa = PBXGroup;
+			children = (
+				744B25722F7A788500F2A8EB /* AppDelegate.swift */,
+				744B25732F7A788500F2A8EB /* Assets.xcassets */,
+				744B25742F7A788500F2A8EB /* BuildsView.swift */,
+				744B25752F7A788500F2A8EB /* CalculatorView.swift */,
+				744B25762F7A788500F2A8EB /* CompareView.swift */,
+				744B25772F7A788500F2A8EB /* ContentView.swift */,
+				744B25782F7A788500F2A8EB /* CritColors.swift */,
+				744B25792F7A788500F2A8EB /* CritComponents.swift */,
+				744B257A2F7A788500F2A8EB /* CritTrackerViewModel.swift */,
+				744B257B2F7A788500F2A8EB /* CritVisualStyle.swift */,
+				744B257C2F7A788500F2A8EB /* HistoryView.swift */,
+				744B257D2F7A788500F2A8EB /* HomeView.swift */,
+				744B257E2F7A788500F2A8EB /* Info.plist */,
+				744B25802F7A788500F2A8EB /* LaunchScreen.storyboard */,
+				744B25822F7A788500F2A8EB /* Main.storyboard */,
+				744B25832F7A788500F2A8EB /* Models.swift */,
+				744B25842F7A788500F2A8EB /* NotificationManager.swift */,
+				744B25852F7A788500F2A8EB /* OnboardingView.swift */,
+				744B25862F7A788500F2A8EB /* RemindersView.swift */,
+				744B25872F7A788500F2A8EB /* RootView.swift */,
+				744B25882F7A788500F2A8EB /* SceneDelegate.swift */,
+				744B25892F7A788500F2A8EB /* SettingsView.swift */,
+				744B258A2F7A788500F2A8EB /* SimulationView.swift */,
+				744B258B2F7A788500F2A8EB /* StatsView.swift */,
+				744B258C2F7A788500F2A8EB /* ViewController.swift */,
+			);
+			path = 103CritTracker;
+			sourceTree = "<group>";
+		};
 		746C18742F7069C000F44B30 = {
 			isa = PBXGroup;
 			children = (
-				746C187F2F7069C000F44B30 /* 103CritTracker */,
+				744B258D2F7A788500F2A8EB /* 103CritTracker */,
 				746C187E2F7069C000F44B30 /* Products */,
+				53A1301F547F5DB966B0448D /* Pods */,
+				29F597AF5BF963DC44095F5E /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,6 +150,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 746C18902F7069C200F44B30 /* Build configuration list for PBXNativeTarget "103CritTracker" */;
 			buildPhases = (
+				76CC657A855C4C6F9C615BF0 /* [CP] Check Pods Manifest.lock */,
 				746C18792F7069C000F44B30 /* Sources */,
 				746C187A2F7069C000F44B30 /* Frameworks */,
 				746C187B2F7069C000F44B30 /* Resources */,
@@ -73,12 +159,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				746C187F2F7069C000F44B30 /* 103CritTracker */,
-			);
 			name = 103CritTracker;
-			packageProductDependencies = (
-			);
 			productName = 103CritTracker;
 			productReference = 746C187D2F7069C000F44B30 /* 103CritTracker.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +180,7 @@
 				};
 			};
 			buildConfigurationList = 746C18782F7069C000F44B30 /* Build configuration list for PBXProject "103CritTracker" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +188,6 @@
 				Base,
 			);
 			mainGroup = 746C18742F7069C000F44B30;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 746C187E2F7069C000F44B30 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +202,93 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				744B25A32F7A788500F2A8EB /* Assets.xcassets in Resources */,
+				744B25A52F7A788500F2A8EB /* LaunchScreen.storyboard in Resources */,
+				744B25A62F7A788500F2A8EB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		76CC657A855C4C6F9C615BF0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-103CritTracker-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		746C18792F7069C000F44B30 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				744B258E2F7A788500F2A8EB /* AppDelegate.swift in Sources */,
+				744B258F2F7A788500F2A8EB /* BuildsView.swift in Sources */,
+				744B25902F7A788500F2A8EB /* CalculatorView.swift in Sources */,
+				744B25912F7A788500F2A8EB /* CompareView.swift in Sources */,
+				744B25922F7A788500F2A8EB /* ContentView.swift in Sources */,
+				744B25932F7A788500F2A8EB /* CritColors.swift in Sources */,
+				744B25942F7A788500F2A8EB /* CritComponents.swift in Sources */,
+				744B25952F7A788500F2A8EB /* CritTrackerViewModel.swift in Sources */,
+				744B25962F7A788500F2A8EB /* CritVisualStyle.swift in Sources */,
+				744B25972F7A788500F2A8EB /* HistoryView.swift in Sources */,
+				744B25982F7A788500F2A8EB /* HomeView.swift in Sources */,
+				744B25992F7A788500F2A8EB /* Models.swift in Sources */,
+				744B259A2F7A788500F2A8EB /* NotificationManager.swift in Sources */,
+				744B259B2F7A788500F2A8EB /* OnboardingView.swift in Sources */,
+				744B259C2F7A788500F2A8EB /* RemindersView.swift in Sources */,
+				744B259D2F7A788500F2A8EB /* RootView.swift in Sources */,
+				744B259E2F7A788500F2A8EB /* SceneDelegate.swift in Sources */,
+				744B259F2F7A788500F2A8EB /* SettingsView.swift in Sources */,
+				744B25A02F7A788500F2A8EB /* SimulationView.swift in Sources */,
+				744B25A12F7A788500F2A8EB /* StatsView.swift in Sources */,
+				744B25A22F7A788500F2A8EB /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		744B25802F7A788500F2A8EB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				744B257F2F7A788500F2A8EB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		744B25822F7A788500F2A8EB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				744B25812F7A788500F2A8EB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		746C18912F7069C200F44B30 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 281E45217712B12F1351F2EB /* Pods-103CritTracker.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +296,36 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 103CritTracker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CritTracker;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-03CritTracker";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mor.cr9ttr2ck0r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		746C18922F7069C200F44B30 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CAB0C480310420B4E1F3822B /* Pods-103CritTracker.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +333,30 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 103CritTracker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CritTracker;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-03CritTracker";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mor.cr9ttr2ck0r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
